@@ -1,4 +1,4 @@
-# Objektbeschreibung![](media/f9496c511a5e837ecc15865d35ca14b5.jpeg)
+![](media/f9496c511a5e837ecc15865d35ca14b5.jpeg)
 
 # Einleitung
 
