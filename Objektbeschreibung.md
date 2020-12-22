@@ -15,52 +15,27 @@ Energiewende beizutragen.
 #### Eckdaten
 
 -   Adresse: 82205 Gilching
-
--   Baujahr: **2017 - 2018**
-
+-   Baujahr: 2017 - 2018
 -   Gebäudetyp: Freistehendes Einfamilienhaus mit Einliegerwohnung
-
 -   Wohnfläche: 210 m²
-
 -   Nutzfläche: 100 m²
-
 -   Zimmer: 8
-
 -   Gebaut zur Erfüllung folgender Standards und Richtlinien:
-
--   KfW 40 PLUS
-
--   KfW 431 Energieeffizient Bauen und Sanieren –Baubegleitung
-
--   10.000-Häuser-Programm EnergieBonusBayern mit „TechnikBonus“ für
-
+    -   KfW 40 PLUS
+    -   KfW 431 Energieeffizient Bauen und Sanieren –Baubegleitung
+    -   10.000-Häuser-Programm EnergieBonusBayern mit „TechnikBonus“ für
 -   Energieeffizienter Neubau als 1-Liter-Haus
-
 -   innovative Heiz- und Speicher-Systeme
-
     -   Wärmepumpe
-
     -   Solarthermieanlage mit Wärmespeicher
-
     -   Netzdienliche Photovoltaik
-
 -   Anforderungen des EEWärmeG werden 5-fach übertroffen!  
-    
-
     ![](media/02b2255c2c6f9b345f1ef750034fa5f7.png)
-
--   Endenergiebedarf: **7,6 kWh/(m²·a)**
-
--   CO2-Emissionen: **2,7 kg/(m²·a)** *ca. 13 t/j Einsparung gegenüber EnEV
-    Referenzgebäude*
-
--   Gebäudenutzfläche (AN): **334,6 m²**
-
--   Wesentliche Energieträger: Mix aus Photovoltaik, Stromspeicher und Stromnetz
-    für Heizung und Warmwasser mit Wärmepumpe und Latentwärmespeicher
-
--   Deckung nach EEWärmeG: 95% durch Umweltwärme des Wärme- und Kältebedarfs aus
-    Sonne, Regen, Luft und Geothermie
+    -   Endenergiebedarf: **7,6 kWh/(m²·a)**
+    -   CO2-Emissionen: **2,7 kg/(m²·a)** *ca. 13 t/j Einsparung gegenüber EnEV Referenzgebäude*
+    -   Gebäudenutzfläche (AN): **334,6 m²**
+    -   Wesentliche Energieträger: Mix aus Photovoltaik, Stromspeicher und Stromnetz für Heizung und Warmwasser mit Wärmepumpe und Latentwärmespeicher
+    -   Deckung nach EEWärmeG: 95% durch Umweltwärme des Wärme- und Kältebedarfs aus Sonne, Regen, Luft und Geothermie
 
 # Objektbeschreibung
 
