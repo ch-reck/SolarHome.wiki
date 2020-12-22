@@ -1,3 +1,5 @@
+This Wiki presents the approach and solution to achieve a energy efficient and CO2-netural house.
+
 * [Description](Description)
 * Image Gallery
   - [Basement](Basement)
