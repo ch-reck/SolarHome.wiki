@@ -44,7 +44,7 @@ einem 656 m² Grundstück gebaut. Das Hauptgebäude ist komplett unterkellert. E
 Garage schließt sich an der nordöstlichen Seite des Gebäudes an, und gibt dem
 Baukörper ein symmetrisches Erscheinungsbild.
 
-![](media/4c5f2d271b8c3141519f70b6d9e146d5.png)
+![Bauplan Solarhaus - Ansichten](images/2017_SolarHaus.png")
 
 Große bodentiefe Fenster auf der Süd- und Westseite laden die Sonnenwärme ins
 Haus ein. Kleinere Nord- und Ostfenster bieten Helligkeit und gute
@@ -121,7 +121,7 @@ Jahres vollständig selbst aus Sonnenenergie zu versorgen.
 Die folgende Abbildung zeigt das vollständige Schema der bivalenten Solar- und
 Heizungsanlage mit all seinen Komponenten.
 
-![](media/4babf82d62427693e49d7bae827c8a97.png)
+![Anlagenschema](images/2020_SolarHeatingSystem.png)
 
 ### Hybride Solaranlage
 
@@ -228,13 +228,9 @@ Durchmesser und 5,5 m Länge, innen emailliert mit einer Wandstärke von 10 mm.
 Dieser wurde vertikal im Boden ohne Isolierung vergraben. Vorteilhaft ist das
 „vergrößerte“ Volumen, da das Erdreich im Winter wärmer als der Tank ist.
 
-![](media/4c56f3ac1e6ccfe25d5b18c47cdb27ee.jpeg)
+![Stahltank als Eisspeicher](images/20170519-145732.jpg)
 
-Stahltank als Eisspeicher
-
-![](media/f8d79b613e6c36db182b58bc64e6d9d9.jpeg)
-
-Einer der zehn Wärmetauscher-Türme
+![Einer der zehn Wärmetauscher-Türme](images/20170701-115557.jpg)
 
 Zehn dieser Wärmetauscher-Türme wurden senkrecht nebeneinander im Stahltank
 installiert. Betonringe mit einem Kanaldeckel überbrücken die 1,5 m zwischen
@@ -242,9 +238,7 @@ Tankoberseite und Oberkante des Erdreichs. In diesem Bereich werden alle
 Wärmetauscher-Türme in Parallelschaltung zusammengeführt. Dieses ermöglicht
 einen hohen Volumenstrom bei gleichzeitig guter Wärmeverteilung.
 
-![](media/cf238011b2d9a0d1c04d7e5a896f76a6.jpeg)
-
-Anschluss der Wärmetauscher am Latentwärmespeicher
+![Anschluss der Wärmetauscher am Latentwärmespeicher](images/20170701-195157.jpg)
 
 ### Fußbodenheizung
 
@@ -283,7 +277,7 @@ ausgegangen werden.
 
 ### Wände
 
-![](media/52bc99833a0a84e0f2099566cae43e56.png)
+![Wandaufbau it gedämmten Ziegeln](images/20170713-102412.jpg)
 
 Die Haus-Außenwände sind mit dem innovativen Kellerer ZMK X-6,5 Ziegel aufgebaut
 [^3]. Mit den Eigenschaften dieses Ziegels lassen sich Mehrfamilien- und
@@ -308,7 +302,7 @@ sorgfältige Zusammensetzung von Photovoltaik- und Solarthermischen-Modulen,
 einer Wärmepumpe, einem großen Latentwärmespeicher und der passenden
 Massivbauweise möglich ist.
 
-![](media/0410f231f81fc0f970cc9e13aee4b554.png)
+![Energie Bilanz](images/2020_EnergieBilanz.png")
 
 Die gemessene solare Erzeugung (8160) ist größer als der Strombedarf für die
 Heizung und Warmwasser (3230 + 4000).
@@ -322,7 +316,7 @@ Die Berechnung nach dem EEWaermeG ergibt eine Übererfüllung der
 EnEV-Anforderungswerte um 300%. Das Gebäude erfüllt die Anforderungen des
 EEWärmeG zu über 490 %.
 
-![](media/4acfba61718ea85736376d040d868fe9.png)
+![Energieausweis (Auszug)](images/2018_Energieausweis.png")
 
 >   Die Hochrechnung der CO2-Emission von 2,7 kg/(m²·a) aus dem Energieausweis,
 >   ergibt im Vergleich gegenüber dem EnEV-Referenzhaus eine Einsparung von ca.
