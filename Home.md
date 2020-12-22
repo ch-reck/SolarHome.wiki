@@ -2,7 +2,8 @@
 
 This Wiki presents the approach and solution to achieve a energy efficient and CO2-netural house.
 
-Table of Content
-* [Description](/ch-reck/KostalVartaHome/wiki/Objektbeschreibung) _(Note: in german)_
+Table of Contents
+* [Description](/ch-reck/KostalVartaHome/wiki/Description) (in german: [Objektbeschreibung](/ch-reck/KostalVartaHome/wiki/Objektbeschreibung))
+
 
 
