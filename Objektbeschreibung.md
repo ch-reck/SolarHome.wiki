@@ -334,8 +334,6 @@ Die Kombination der Ideen und Produktauswahl bei diesem Solarhaus mit
 Eisspeicher sind geeignet für jeden Neubau. Auch in einer Massivbauweise sind
 Passivhäuser möglich.
 
-Zukünftige Häuser „Am Brunnerfeld“ und andere Neubaugebiete können sich an
-diesem innovativen Energiekonzept und Kombination von vorhandenen Technologien
-orientieren.
+Neubauprojekte können sich an diesem innovativen Energiekonzept und Kombination 
+von vorhandenen Technologien orientieren.
 
-Gerne gebe ich Führungen und Auskunft über die Technik im Haus.
