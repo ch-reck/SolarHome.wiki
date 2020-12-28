@@ -140,10 +140,11 @@ gesuchten Erfahrung und entsprechenden Anlagen. Fa. *res* hat mich gut bei der
 Auslegung und Dimensionierung der Anlage beraten. Folgende Abbildung zeigt den
 Aufbau dieser Module [^1].
 
-[^1]: Quelle:
-    <https://res-energie.de/res-produkte/pv-kombimodule-hybridkollektor-pvt/>
+(media/0de1920cae11507eec2b5aa7c8921add.jpeg)
 
-![https://res-energie.de/wp-content/uploads/2016/03/PV-Kombimodul-Grafik.jpg](media/0de1920cae11507eec2b5aa7c8921add.jpeg)
+[^1]: Quelle:
+* <https://res-energie.de/res-produkte/pv-kombimodule-hybridkollektor-pvt/>
+* ![https://res-energie.de/wp-content/uploads/2016/03/PV-Kombimodul-Grafik.jpg]
 
 Die Photovoltaikelemente werden in zwei Gruppen von 15 und 20 Modulen in Serie
 verdrahtet (Strings). Die thermischen Elemente werden nach Tichelmann verrohrt.
@@ -277,7 +278,7 @@ ausgegangen werden.
 
 ### Wände
 
-![Wandaufbau it gedämmten Ziegeln](images/20170713-102412.jpg)
+![Wandaufbau mit gedämmten Ziegeln](images/20170713-102412.jpg)
 
 Die Haus-Außenwände sind mit dem innovativen Kellerer ZMK X-6,5 Ziegel aufgebaut
 [^3]. Mit den Eigenschaften dieses Ziegels lassen sich Mehrfamilien- und
