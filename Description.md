@@ -1,3 +1,5 @@
+![](media/f9496c511a5e837ecc15865d35ca14b5.jpeg)
+
 ## Introduction
 
 Energy-saving houses are manufactured with different characteristics and efficiency classes. Our goal was to create a house that can be operated energy-neutral over the years. The resulting house exceeds expectations both in the calculations and in the measurements of the first two years.
@@ -176,7 +178,7 @@ With an e-vehicle with power-to-home capability, the house can be self-sufficien
 
 The calculation according to the EEWaermeG results in an over-fulfillment of the EnEV requirement values ​​by 300%. The building meets the requirements of the EEWärmeG to over 490%.
 
-![Energy-Certificate (extract)](images/2018_Energieausweis.png")
+![Energy-Certificate (extract)](images/2018_Energieausweis.png)
 
 > The extrapolation of the CO2 emissions of 2.7 kg / (m² · a) from the energy certificate results in a saving of approx. 13 tons of CO2 per year compared to the EnEV reference house!
 
