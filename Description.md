@@ -34,7 +34,7 @@ Here we present this idea of ​​a house, fed from 100% renewable energy, to a
 
 The house has a floor area of ​​94.5 m² plus a 24 m² comfort room, built on a 656 m² plot. The complete building sits on a  livable basement. A garage is attached to the northeast side of the building and gives the structure a symmetrical appearance.
 
-![Solar House](images/2017_SolarHaus.png")
+![Solar House](images/2017_SolarHaus.png)
 
 Large floor-to-ceiling windows on the south and west sides invite the sun's warmth into the house. Smaller north and east windows offer brightness and good ventilation. The basement is surrounded by a light trench that offers the guest room a pleasant view from the outside and daylight.
 
@@ -168,7 +168,7 @@ The roof construction consists of 24cm wood rafters with insulation between the 
 
 The house demonstrates that future-oriented construction is possible through a careful combination of photovoltaic and solar thermal modules, a heat pump, a large latent heat storage system and the appropriate solid construction.
 
-![Energy Usage](images/2020_EnergieBilanz.png")
+![Energy Usage](images/2020_EnergieBilanz.png)
 
 The measured solar generation (8160 kWh) is greater than the electricity demand for heating and hot water (3230 + 4000 kWh).
 
