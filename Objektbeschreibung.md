@@ -317,7 +317,7 @@ Die Berechnung nach dem EEWaermeG ergibt eine Übererfüllung der
 EnEV-Anforderungswerte um 300%. Das Gebäude erfüllt die Anforderungen des
 EEWärmeG zu über 490 %.
 
-![Energieausweis (Auszug)](images/2018_Energieausweis.png")
+![Energieausweis (Auszug)](images/2018_Energieausweis.png)
 
 >   Die Hochrechnung der CO2-Emission von 2,7 kg/(m²·a) aus dem Energieausweis,
 >   ergibt im Vergleich gegenüber dem EnEV-Referenzhaus eine Einsparung von ca.
