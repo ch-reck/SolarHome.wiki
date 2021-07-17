@@ -44,7 +44,7 @@ einem 656 m² Grundstück gebaut. Das Hauptgebäude ist komplett unterkellert. E
 Garage schließt sich an der nordöstlichen Seite des Gebäudes an, und gibt dem
 Baukörper ein symmetrisches Erscheinungsbild.
 
-![Bauplan Solarhaus - Ansichten](images/2017_SolarHaus.png")
+![Bauplan Solarhaus - Ansichten](images/2017_SolarHaus.png)
 
 Große bodentiefe Fenster auf der Süd- und Westseite laden die Sonnenwärme ins
 Haus ein. Kleinere Nord- und Ostfenster bieten Helligkeit und gute
@@ -140,7 +140,7 @@ gesuchten Erfahrung und entsprechenden Anlagen. Fa. *res* hat mich gut bei der
 Auslegung und Dimensionierung der Anlage beraten. Folgende Abbildung zeigt den
 Aufbau dieser Module [^1].
 
-(media/0de1920cae11507eec2b5aa7c8921add.jpeg)
+![](media/0de1920cae11507eec2b5aa7c8921add.jpeg)
 
 [^1]: Quelle:
 * <https://res-energie.de/res-produkte/pv-kombimodule-hybridkollektor-pvt/>
@@ -303,7 +303,7 @@ sorgfältige Zusammensetzung von Photovoltaik- und Solarthermischen-Modulen,
 einer Wärmepumpe, einem großen Latentwärmespeicher und der passenden
 Massivbauweise möglich ist.
 
-![Energie Bilanz](images/2020_EnergieBilanz.png")
+![Energie Bilanz](images/2020_EnergieBilanz.png)
 
 Die gemessene solare Erzeugung (8160) ist größer als der Strombedarf für die
 Heizung und Warmwasser (3230 + 4000).
